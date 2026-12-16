@@ -1,18 +1,4 @@
-<div align="center">
-
-<a href="https://linkedin.com/in/barath-suresh"><img src="./assets/badge-linkedin.svg" alt="LinkedIn" /></a>
-<a href="https://barathsuresh.github.io"><img src="./assets/badge-portfolio.svg" alt="Portfolio" /></a>
-<a href="mailto:bsures11@asu.edu"><img src="./assets/badge-email.svg" alt="Email" /></a>
-<a href="https://instagram.com/baraxh.s"><img src="./assets/badge-instagram.svg" alt="Instagram" /></a>
-
-<br /><br />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-dark.svg" />
-  <img src="./assets/terminal-light.svg" width="100%" alt="Barath Suresh: software engineer and MS Computer Science student at Arizona State University" />
-</picture>
-
-</div>
+<p align="center"><img src="./assets/top.svg" width="100%" align="top" alt="Developer passport of Barath Suresh, photo, details, journey stamps and skills" /><a href="https://linkedin.com/in/barath-suresh"><img src="./assets/linkedin.svg" width="25%" align="top" alt="LinkedIn" /></a><a href="https://barathsuresh.github.io"><img src="./assets/portfolio.svg" width="25%" align="top" alt="Portfolio" /></a><a href="mailto:bsures11@asu.edu"><img src="./assets/email.svg" width="25%" align="top" alt="Email" /></a><a href="https://instagram.com/baraxh.s"><img src="./assets/instagram.svg" width="25%" align="top" alt="Instagram" /></a></p>
 
 <details>
 <summary><b>Read as text</b></summary>
