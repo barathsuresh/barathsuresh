@@ -28,6 +28,8 @@ def fetch():
 def pick(items):
     commits = {}
     for item in items:
+        if item["repository"].get("full_name", "").lower() == f"{USER}/{USER}":
+            continue
         message = item["commit"]["message"].strip()
         if item["repository"]["private"] or not message or message.startswith("Merge "):
             continue
