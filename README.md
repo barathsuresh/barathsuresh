@@ -5,7 +5,7 @@
 
 <!-- Animated Typing Tagline -->
 <a href="https://barathsuresh.github.io">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=MS+in+Computer+Science+%40+Arizona+State+University+(3.77+GPA);Previously+Software+Engineer+%40+Tata+Elxsi+(Spring+Boot+%26+AI);Building+Distributed+Systems%2C+Cloud+Infra+%26+Safe+AI+Agents;70%25+faster+async+pipelines+%7C+100ms+to+7ms+auth+%7C+36m+to+6s+RAG+index" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=MS+in+Computer+Science+%40+Arizona+State+University;Previously+Software+Engineer+%40+Tata+Elxsi+(Spring+Boot+%26+AI);Building+Distributed+Systems%2C+Cloud+Infra+%26+Safe+AI+Agents;70%25+faster+async+pipelines+%7C+100ms+to+7ms+auth+%7C+36m+to+6s+RAG+index" alt="Typing SVG" />
 </a>
 
 <br />
@@ -22,7 +22,7 @@
 
 ### About Me
 
-- **Education:** M.S. in Computer Science at **Arizona State University** (May 2027, 3.77/4.00 GPA)
+- **Education:** M.S. in Computer Science at **Arizona State University** (May 2027)
 - **Research:** Building safety-first proactive AI desktop agents with human-in-the-loop approval gates, secret masking, and prompt-injection defenses
 - **Experience:** Former Software Engineer at **Tata Elxsi** building **Java / Spring Boot** microservices, **RabbitMQ** async ingestion pipelines, and **Spring AI** log anomaly detection
 - **Focus:** Backend & Distributed Systems (`Java`, `Go`, `Python`), Cloud Infrastructure (`AWS`, `GCP`, `Terraform`, `Kubernetes`), and Applied AI (`RAG`, `QLoRA`, `Agents`)
@@ -59,7 +59,7 @@
 
 <br /><br />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=barathsuresh&theme=tokyo-night&hide_border=true&bg_color=0d1117" width="95%" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=barathsuresh&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
 
 </div>
 
