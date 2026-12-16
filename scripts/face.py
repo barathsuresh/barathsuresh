@@ -18,8 +18,8 @@ FEATURES = [(158, 168, 193, 176), (219, 168, 256, 176), (163, 178, 189, 188),
             (222, 178, 248, 188), (194, 212, 222, 219), (190, 241, 226, 247)]
 RAMP = " .:-=+*#%@"  # light to dark
 CYAN, RED, YELLOW, INK = "#00e5ff", "#ff003c", "#fcee0a", "#161616"
-BURSTS = [(28, 46), (68, 74), (88, 96)]  # percent of each loop that glitches
-LOOP = 4  # seconds
+BURSTS = [(30, 40), (78, 84)]  # percent of each loop that glitches
+LOOP = 6  # seconds
 
 
 def shade(svg):
@@ -66,7 +66,7 @@ def keyframes(name, rng, frame, rest):
     """Hold still, then jump to a new random frame every few percent during each burst."""
     body = f"0%{{{rest}}}"
     for start, end in BURSTS:
-        for percent in range(start, end, 2):
+        for percent in range(start, end, 3):
             body += f"{percent}%{{{frame(rng)}}}"
         body += f"{end}%{{{rest}}}"
     return f"@keyframes {name}{{{body}100%{{{rest}}}}}"
@@ -99,7 +99,7 @@ def glitch(name, source, box, cuts, reach, delay, seed):
         body += layer(f"s{i}", still,
                       lambda r: f"transform:translate({r.choice([0, 0, -1, 1, .5, -.5]) * reach * 1.6:.1f}px,0px)",
                       slice_)
-    for i, color in enumerate((YELLOW, CYAN, RED, YELLOW)):
+    for i, color in enumerate((YELLOW, RED)):
         body += layer(f"b{i}", f"{still};opacity:0",
                       lambda r: f"transform:translate({r.uniform(-20, 20):.0f}px,{r.uniform(0, height):.0f}px);"
                                 f"opacity:{r.choice([0, 1, .85])}",
@@ -113,7 +113,7 @@ def glitch(name, source, box, cuts, reach, delay, seed):
 def build_face(image):
     font = f'font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="{SIZE}" font-weight="800"'
     block = glitch("face", f"<g {font}>{ascii_rows(image)}</g>", (LEFT, TOP - 6, WIDTH, HEIGHT + 6),
-                   [.14, .2, .37, .42, .63, .74], 11, 0, 1)
+                   [.37, .5], 11, 0, 1)
     return f"<!--ascii-->{block}<!--/ascii-->"
 
 

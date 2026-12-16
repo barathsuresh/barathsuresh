@@ -49,30 +49,9 @@ def language_line(totals, count=6):
                            for name, size in kept.most_common(count))
 
 
-def counting(line, x, y, size):
-    """The line with every digit counting up from zero, then holding, in a 14 second loop."""
-    step, row = size * 0.602, 24
-    still = [(i, c) for i, c in enumerate(line) if not c.isdigit() and c != " "]
-    frames = "".join(
-        f"@keyframes n{d}{{0%,22%{{transform:translateY({d * row}px);animation-timing-function:steps({d})}}"
-        f"34%,100%{{transform:translateY(0)}}}}" for d in range(1, 10))
-    out = (f"<style>@media (prefers-reduced-motion:no-preference){{{frames}}}</style>"
-           f'<clipPath id="lc"><rect x="{x - 4}" y="{y - 15}" width="760" height="20"/></clipPath>'
-           f'<g font-family="{MONO}" font-size="{size}" font-weight="700" fill="#161616">'
-           f'<text x="{" ".join(f"{x + i * step:.1f}" for i, _ in still)}" y="{y}">'
-           f'{escape("".join(c for _, c in still))}</text><g clip-path="url(#lc)">')
-    for i, c in enumerate(line):
-        if c.isdigit():
-            d = int(c)
-            move = f' style="animation:n{d} 14s linear infinite"' if d else ""
-            out += (f"<g{move}>" + "".join(
-                f'<text x="{x + i * step:.1f}" y="{y - (d - k) * row}">{k}</text>' for k in range(d + 1)) + "</g>")
-    return out + "</g></g>"
-
-
 def update_languages(svg, line):
     """Only the values sit between the markers, so effects added around the label and row survive."""
-    block = "<!--langs-->" + counting(line, 200, 1290, 17) + "<!--/langs-->"
+    block = "<!--langs-->" + text(200, 1290, line, 17, "#161616") + "<!--/langs-->"
     if "<!--langs-->" in svg:
         return re.sub(r"<!--langs-->.*?<!--/langs-->", lambda _: block, svg, flags=re.S)
     # first run: move the divider and the two lines under it down to make room for the new row
